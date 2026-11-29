@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Temporarily hide workspaces",
+    "description": "Add a Temporarily hidden view beside Active and Archived in the default and Claude Style sidebars. Right-click a workspace and choose Hide. To put it back, open Temporarily hidden, right-click it, and choose Restore to active. The current client keeps your hidden workspace list."
+  }
+}
