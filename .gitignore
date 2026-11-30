@@ -1,0 +1,5 @@
+/thetaio-dsh-nav-compact-*.tgz
+/assets/raw/
+/.env
+/.env.*
+!/.env.example
